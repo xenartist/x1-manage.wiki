@@ -35,7 +35,14 @@
 
 <img width="1439" height="785" alt="image" src="https://github.com/user-attachments/assets/dea6d5bd-2ad6-495f-adfa-fd37410b6f07" />
 
-* Click 'Update' button
+* Click 'Update' button of 'Withdraw Authority' and input the Public Address of New Withdrawer Account into the 'New Withdraw Authority Address', then do 'Update Authority'
+
+<img width="643" height="589" alt="image" src="https://github.com/user-attachments/assets/4d6e712c-8054-4558-8d5d-1f90ddbcfd82" />
+
+* Once 'Update Authority' successfully, the Old Withdrawer Account should not have the 'Withdraw Authority' of current Vote Account
+
+* Switch the connected wallet to New Withdrawer Account (Hardware Wallet) in Backpack Web Wallet, then you should see 'You have withdraw authority' for current Vote Account
+
 
 
 
