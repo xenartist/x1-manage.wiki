@@ -41,6 +41,9 @@
 
 * Once 'Update Authority' successfully, the Old Withdrawer Account should not have the 'Withdraw Authority' of current Vote Account
 
+<img width="1428" height="645" alt="image" src="https://github.com/user-attachments/assets/7fc94633-5772-48f6-9155-9f788aa98ac5" />
+
+
 * Switch the connected wallet to New Withdrawer Account (Hardware Wallet) in Backpack Web Wallet, then you should see 'You have withdraw authority' for current Vote Account
 
 
